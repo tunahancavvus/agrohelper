@@ -97,5 +97,4 @@ Bu proje MIT Lisansı ile lisanslanmıştır. Özgürce kullanabilir, geliştire
 > 💡 Proje Kurucusu: @tunahancavvus — Sorularınız, yeni ürün önerileriniz veya iş birlikleri için GitHub Issues sekmesini kullanabilirsiniz.
 > 
 
-**GitHub'a eklemek için:** `agrohelper` deponun ana sayfasında `README.md` dosyasına tıkla → sağ üstteki **kalem (Edit)** simgesine bas → içindeki eski yazıyı silip bunu yapıştır → sağ üstten yeşil **Commit changes** butonuna tıkla.
 
