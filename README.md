@@ -1,5 +1,5 @@
 
-# 🌱 AgroHelper
+# 🌱 AgroPusula
 
 **Ziraat mühendisleri, tarım danışmanları ve üreticiler için açık kaynaklı, yapay zeka destekli tarımsal karar destek ve saha raporlama uygulaması.**
 
