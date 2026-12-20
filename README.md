@@ -1,4 +1,4 @@
-# Aşağıdaki metni olduğu gibi kopyalayıp GitHub depondaki README.md dosyasının içine yapıştırabilirsin (köşeli parantez içindeki kullanıcı adını kendi GitHub kullanıcı adınla değiştirmen yeterli).
+
 # 🌱 AgroHelper
 
 **Ziraat mühendisleri, tarım danışmanları ve üreticiler için açık kaynaklı, yapay zeka destekli tarımsal karar destek ve saha raporlama uygulaması.**
